@@ -1,0 +1,176 @@
+Microsoft Windows [Version 10.0.26300.10251]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\KUSUMA\OneDrive\Desktop\COMPUTER-NETWORK LAB>ipconfig
+
+Windows IP Configuration
+
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::387e:8e82:1f9b:a3a6%5
+   IPv4 Address. . . . . . . . . . . : 172.19.30.153
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Default Gateway . . . . . . . . . : 172.19.0.1
+
+C:\Users\KUSUMA\OneDrive\Desktop\COMPUTER-NETWORK LAB>ipconfig/all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : DESKTOP-7GNTCRB
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : 4E-23-38-03-3A-D7
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : 42-23-38-03-3A-D7
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek RTL8852BE WiFi 6 802.11ax PCIe Adapter
+   Physical Address. . . . . . . . . : 4C-23-38-03-3A-D7
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::387e:8e82:1f9b:a3a6%5(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.19.30.153(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Lease Obtained. . . . . . . . . . : 21 December 2026 13:33:57
+   Lease Expires . . . . . . . . . . : 21 December 2026 15:59:22
+   Default Gateway . . . . . . . . . : 172.19.0.1
+   DHCP Server . . . . . . . . . . . : 172.19.0.1
+   DHCPv6 IAID . . . . . . . . . . . : 88875832
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-A5-80-59-4C-23-38-03-3A-D7
+   DNS Servers . . . . . . . . . . . : 8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\KUSUMA\OneDrive\Desktop\COMPUTER-NETWORK LAB>ping 127.0.01
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time=1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 1ms, Average = 0ms
+
+C:\Users\KUSUMA\OneDrive\Desktop\COMPUTER-NETWORK LAB>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\KUSUMA\OneDrive\Desktop\COMPUTER-NETWORK LAB>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\KUSUMA\OneDrive\Desktop\COMPUTER-NETWORK LAB>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\KUSUMA\OneDrive\Desktop\COMPUTER-NETWORK LAB>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=70ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=203ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=188ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=200ms TTL=115
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 70ms, Maximum = 203ms, Average = 165ms
+
+C:\Users\KUSUMA\OneDrive\Desktop\COMPUTER-NETWORK LAB>nslookup google.com
+Server:  dns.google
+Address:  8.8.8.8
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:101f::8b
+          2404:6800:4000:101f::64
+          2404:6800:4000:101f::71
+          2404:6800:4000:101f::66
+          192.178.174.102
+          192.178.174.100
+          192.178.174.138
+          192.178.174.139
+          192.178.174.113
+          192.178.174.101
+
+
+C:\Users\KUSUMA\OneDrive\Desktop\COMPUTER-NETWORK LAB>tracert google.com
+
+Tracing route to google.com [192.178.174.102]
+over a maximum of 30 hops:
+
+  1    16 ms     7 ms     3 ms  172.19.0.1
+  2    14 ms    12 ms     9 ms  static-14-192-0-209.ctrls.in [14.192.0.209]
+  3    30 ms    57 ms   219 ms  198.18.54.12
+  4     *        *        *     Request timed out.
+  5     *        *        *     Request timed out.
+  6     *        *        *     Request timed out.
+  7     *        *        *     Request timed out.
+  8   193 ms    35 ms    70 ms  142.250.174.44
+  9    22 ms    26 ms    24 ms  lcbomo-in-f102.1e100.net [192.178.174.102]
+
+Trace complete.
+
+C:\Users\KUSUMA\OneDrive\Desktop\COMPUTER-NETWORK LAB>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+4C-23-38-03-3A-D7   \Device\Tcpip_{1F621CD4-4CD9-4F77-B3F8-448D79F22119}
+
+C:\Users\KUSUMA\OneDrive\Desktop\COMPUTER-NETWORK LAB>
